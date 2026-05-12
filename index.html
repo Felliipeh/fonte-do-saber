@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Fonte do Saber - Links Oficiais</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet" />
+        <style>
+            body {
+                font-family: 'Outfit', sans-serif;
+                background: linear-gradient(180deg, #fdfdfd 0%, #f4f7f9 100%);
+            }
+            .bg-escola-azul {
+                background-color: #005c92;
+            }
+            .text-escola-azul {
+                color: #005c92;
+            }
+            .premium-shadow {
+                box-shadow: 0 10px 30px -10px rgba(0, 92, 146, 0.15);
+            }
+            .fade-up {
+                opacity: 0;
+                animation: fadeInUp 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            }
+            .fade-up-delayed-1 {
+                animation-delay: 0.3s;
+            }
+            .fade-up-delayed-2 {
+                animation-delay: 0.6s;
+            }
+            .fade-up-delayed-3 {
+                animation-delay: 0.9s;
+            }
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(32px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            .btn-hover {
+                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+            .btn-hover:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 15px 35px -12px rgba(0, 92, 146, 0.25);
+            }
+        </style>
+    </head>
+    <body class="text-slate-700 antialiased min-h-screen">
+        <!-- Botão Flutuante de Compartilhar -->
+        <div class="fixed top-6 right-6 z-50 fade-up fade-up-delayed-3">
+            <button
+                onclick="compartilhar()"
+                class="flex items-center justify-center p-3.5 bg-escola-azul text-white rounded-full shadow-xl hover:scale-110 active:scale-95 transition-all duration-300"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2.5"
+                        d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6L15.316 7.316M15 7a3 3 0 116 0 3 3 0 01-6 0zm6 10a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                </svg>
+            </button>
+        </div>
+
+        <div class="max-w-md mx-auto px-6 py-12 flex flex-col items-center min-h-screen fade-up fade-up-delayed-1">
+            <!-- HEADER COM LOGO CENTRALIZADA -->
+            <header class="w-full flex flex-col items-center text-center mb-10 fade-up">
+                <div class="w-full flex flex-col items-center">
+                    <img
+                        src="/logo.png"
+                        alt="Fonte do Saber"
+                        class="w-48 h-auto object-contain drop-shadow-sm"
+                    />
+                    <div class="w-12 h-1 bg-escola-azul rounded-full -mt-2 mb-6"></div>
+                </div>
+                <p class="text-xs font-bold uppercase tracking-[0.3em] text-slate-400">
+                    Educação que inspira
+                </p>
+                <div class="my-6 text-base font-semibold flex flex-col items-center gap-1">
+                    <div class="flex items-center gap-2">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="inline-block h-5 w-5 text-escola-azul mr-1"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5V6.5A2.5 2.5 0 0 1 6.5 4H20v16M4 19.5A2.5 2.5 0 0 1 6.5 22V4"
+                            />
+                        </svg>
+                        <span class="text-escola-azul">Ed. infantil <span class="text-yellow-500 font-bold">GRÁTIS</span></span>
+                        <span class="text-slate-400">•</span>
+                        <span>Fundamental I e II</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- LINKS PRINCIPAIS -->
+            <main class="w-full space-y-4 fade-up fade-up-delayed-2">
+                <!-- WhatsApp Contato Geral -->
+                <a
+                    href="https://wa.me/559887748994?text=Olá!"
+                    class="btn-hover bg-escola-azul text-white block w-full py-5 px-6 rounded-2xl font-bold shadow-2xl shadow-blue-900/20 flex items-center justify-center gap-3 text-base"
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-6 w-6"
+                        viewBox="0 0 32 32"
+                        fill="currentColor"
+                    >
+                        <path
+                            d="M16 3C9.373 3 4 8.373 4 15c0 2.646.865 5.1 2.34 7.1L4 29l7.1-2.34A11.93 11.93 0 0 0 16 27c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 22c-1.97 0-3.81-.57-5.36-1.56l-.38-.24-4.22 1.39 1.39-4.22-.24-.38A9.94 9.94 0 0 1 6 15c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10zm5.27-7.03c-.29-.15-1.7-.84-1.96-.93-.26-.1-.45-.15-.64.15-.19.29-.74.93-.91 1.12-.17.19-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.43-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.64-1.54-.88-2.11-.23-.56-.47-.49-.64-.5-.17-.01-.36-.01-.56-.01-.19 0-.5.07-.76.36-.26.29-1 1-.97 2.43.03 1.43 1.03 2.81 1.18 3.01.15.19 2.03 3.1 4.93 4.22.69.27 1.23.43 1.65.55.69.22 1.32.19 1.81.12.55-.08 1.7-.7 1.94-1.38.24-.67.24-1.25.17-1.38-.07-.13-.26-.2-.55-.35z"
+                        />
+                    </svg>
+                    Fale conosco no WhatsApp
+                </a>
+
+                <!-- Localização -->
+                <a
+                    href="https://maps.app.goo.gl/PqTi7yFndcWJjYbGA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-hover bg-white border border-slate-100 premium-shadow block w-full py-4 px-6 rounded-2xl font-semibold text-escola-azul flex items-center justify-center gap-3 text-base"
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-6 w-6"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                    >
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                        />
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                        />
+                    </svg>
+                    Nossa localização
+                </a>
+
+                <!-- E-mail -->
+                <a
+                    href="mailto:dosaberfonte57@gmail.com"
+                    class="btn-hover bg-white border border-slate-100 premium-shadow block w-full py-4 px-6 rounded-2xl font-semibold text-escola-azul flex items-center justify-center gap-3 text-base"
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-6 w-6"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                    >
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                        />
+                    </svg>
+                    Fale conosco por e-mail
+                </a>
+            </main>
+
+            <!-- FOOTER -->
+            <footer class="mt-auto pt-16 pb-8 text-center w-full fade-up" style="animation-delay: 0.4s;">
+                <div class="flex justify-center gap-12 mb-8">
+                    <a
+                        href="https://www.instagram.com/oficialfontedosaber/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-2 text-slate-400 hover:text-escola-azul transition-colors text-sm font-bold uppercase tracking-widest"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="h-5 w-5"
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5zm4.25 2.75a5.75 5.75 0 1 1 0 11.5a5.75 5.75 0 0 1 0-11.5zm0 1.5a4.25 4.25 0 1 0 0 8.5a4.25 4.25 0 0 0 0-8.5zm5.25 1.25a1 1 0 1 1-2 0a1 1 0 0 1 2 0z"
+                            />
+                        </svg>
+                        Instagram
+                    </a>
+                </div>
+                <p class="text-[10px] text-slate-300 font-bold tracking-[0.4em] uppercase mb-1">
+                    São Luís - Maranhão
+                </p>
+                <p class="text-[10px] text-slate-400 font-semibold tracking-widest mb-0.5">
+                    © Todos os direitos reservados a Centro Educacional Fonte do Saber
+                </p>
+                <p class="text-[10px] text-slate-400 font-semibold tracking-widest">
+                    Desenvolvido por
+                    <a
+                        href="https://wa.me/5598984021537?text=Olá!%20Vim%20pelo%20site%20da%20Fonte%20do%20Saber"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-escola-azul underline hover:text-blue-700"
+                        >Lipe Code</a
+                    >
+                </p>
+            </footer>
+        </div>
+
+        <script>
+            function compartilhar() {
+                const data = {
+                    title: 'Fonte do Saber',
+                    text: 'Confira os links oficiais da Escola Fonte do Saber!',
+                    url: window.location.href,
+                };
+                if (navigator.share) {
+                    navigator.share(data).catch(console.error);
+                } else {
+                    navigator.clipboard.writeText(window.location.href);
+                    alert('Link copiado com sucesso!');
+                }
+            }
+        </script>
+    </body>
+</html>
